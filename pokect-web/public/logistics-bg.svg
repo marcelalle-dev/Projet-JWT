@@ -1,0 +1,44 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="light" x1="800" y1="80" x2="800" y2="1150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A5B4FC" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+
+  <g opacity="0.25" stroke="#94A3B8" stroke-width="2">
+    <path d="M220 170V1080"/>
+    <path d="M420 140V1100"/>
+    <path d="M620 120V1120"/>
+    <path d="M980 120V1120"/>
+    <path d="M1180 140V1100"/>
+    <path d="M1380 170V1080"/>
+  </g>
+
+  <g opacity="0.2" stroke="#64748B" stroke-width="1.5">
+    <path d="M120 240H1480"/>
+    <path d="M120 360H1480"/>
+    <path d="M120 480H1480"/>
+    <path d="M120 600H1480"/>
+    <path d="M120 720H1480"/>
+    <path d="M120 840H1480"/>
+    <path d="M120 960H1480"/>
+  </g>
+
+  <rect x="730" y="90" width="140" height="1000" fill="url(#light)"/>
+
+  <g opacity="0.3" fill="#1E293B">
+    <rect x="150" y="180" width="90" height="820"/>
+    <rect x="390" y="160" width="90" height="860"/>
+    <rect x="570" y="140" width="90" height="900"/>
+    <rect x="940" y="140" width="90" height="900"/>
+    <rect x="1120" y="160" width="90" height="860"/>
+    <rect x="1360" y="180" width="90" height="820"/>
+  </g>
+</svg>
