@@ -33,15 +33,15 @@ docker compose up -d postgres
 Ouvrir Prisma Studio :
 
 ```bash
-DATABASE_URL="postgresql://postgres:VALEUR_RETIREE@localhost:5432/pocket?schema=public" 
+DATABASE_URL="postgresql://postgres:<mot_de_passe>@localhost:5432/pocket?schema=public" 
 npx prisma studio --port 5555
 ```
 
 ## Variables d'environnement
 
 ```bash
-DATABASE_URL="postgresql://postgres:VALEUR_RETIREE@localhost:5432/pocket?schema=public"
-JWT_SECRET=VALEUR_RETIREE
+DATABASE_URL="postgresql://postgres:<mot_de_passe>@localhost:5432/pocket?schema=public"
+JWT_SECRET=<secret_jwt>
 JWT_EXPIRATION=7d
 PORT=3001
 ``

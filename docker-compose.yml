@@ -4,7 +4,7 @@ services:
     restart: always
     environment:
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: VALEUR_RETIREE
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Définir POSTGRES_PASSWORD dans .env}
       POSTGRES_DB: pocket
     ports:
       - "5432:5432"
@@ -18,8 +18,8 @@ services:
     depends_on:
       - postgres
     environment:
-      DATABASE_URL: "postgresql://postgres:VALEUR_RETIREE@postgres:5432/pocket?schema=public"
-      JWT_SECRET: "VALEUR_RETIREE"
+      DATABASE_URL: "postgresql://postgres:${POSTGRES_PASSWORD}@postgres:5432/pocket?schema=public"
+      JWT_SECRET: "${JWT_SECRET:?Définir JWT_SECRET dans .env}"
       JWT_EXPIRATION: "7d"
       PORT: "3001"
     ports:
